@@ -1,0 +1,2 @@
+I used this project to learn how a character controller could be created. The code is messy but this is due to testing many different approaches and trying around with different solutions.
+Tried incorporating a lot of vector math in this project.
